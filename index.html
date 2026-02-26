@@ -4,11 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WeatherS</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div class="search"> 
-        <input type="text" placeholder="Search city..." spellcheck="false"> 
+    <div class="card">
+        <div class="search"> 
+            <input type="text" placeholder="Search city..." spellcheck="false">
+            <button> <img src="img/search.png" alt="search-icon"></button> 
+        </div>
     </div>
+    
+    <div class="city">
+        <h2>City Name</h2> 
+        <p class="date">Date</p>
+    </div>
+    
     <div class="wind"> 
         <div class="wind-speed"> 
             <p>Wind Speed</p> 
@@ -18,10 +28,7 @@
             <img src="img/wind.png" alt="wind-icon">
         </div> 
     </div>
-    <div class="city">
-        <h2>City Name</h2> 
-        <p class="date">Date</p>
-    </div>
+    
     <div class="weather">
         <div class="temperature"> 
             <span>0</span> 
@@ -33,6 +40,9 @@
     </div>
     <div class="time"> 
         <p>Time</p>
+    </div>
+    <div class="error">
+        <p>City not found. Please try again.</p>
     </div>
 </body>
 </html>
