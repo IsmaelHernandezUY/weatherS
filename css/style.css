@@ -77,10 +77,13 @@ body{
 .city{
     text-align: center;
     margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 24px;
 }
 
 .city h2{
     margin: 0;
+    font-size: 24px;
 }
 
 .city .date{
@@ -108,5 +111,20 @@ body{
 
 .time{
     text-align: center;
+    padding-top: 100px;
     color: #666;
+}
+
+.humidity{
+    display: block;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.weather-icon img{
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: 20px auto;
 }

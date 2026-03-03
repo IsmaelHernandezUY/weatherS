@@ -13,36 +13,43 @@
             <button> <img src="img/search.png" alt="search-icon"></button> 
         </div>
     </div>
-    
-    <div class="city">
-        <h2>City Name</h2> 
-        <p class="date">Date</p>
-    </div>
-    
-    <div class="wind"> 
-        <div class="wind-speed"> 
-            <p>Wind Speed</p> 
-            <span>0 km/h</span> 
-        </div>
-        <div class="wind-icon">
-            <img src="img/wind.png" alt="wind-icon">
-        </div> 
-    </div>
-    
     <div class="weather">
+        
+        <div class="city">
+            <h2>City Name</h2> 
+            <p class="date">Date</p>
+        </div>
+        <div class="weather-icon">
+            <img src="img/clear.png" alt="weather-icon">
+        </div>
+    
+        <div class="wind"> 
+            <div class="wind-speed"> 
+                <p>Wind Speed</p> 
+                <span>0 km/h</span> 
+            </div>
+            <div class="wind-icon">
+                <img src="img/wind.png" alt="wind-icon">
+            </div> 
+        </div>
+
         <div class="temperature"> 
             <span>0</span> 
             <span>°C</span> 
         </div> 
-        <div class="description"> 
-            <p>Description</p> 
+        <div class="humidity"> 
+            <p>Humidity</p> 
+            <span>0%</span>
         </div>
+        <hr>
+        <div class="time"> 
+            <p>Time</p>
+        </div>
+        <div class="error">
+            <p>City not found. Please try again.</p>
+        </div>
+
     </div>
-    <div class="time"> 
-        <p>Time</p>
-    </div>
-    <div class="error">
-        <p>City not found. Please try again.</p>
-    </div>
+    <script src="js/script.js"></script>
 </body>
 </html>
